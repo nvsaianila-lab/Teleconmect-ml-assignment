@@ -15,11 +15,23 @@ Telco Customer Churn Dataset
 teleconnect-ml-assignment/
 │
 ├── data/
+│   ├── raw/
+│   └── processed/
 ├── notebooks/
+│   ├── 01_EDA.ipynb
+│   ├── 02_Preprocessing.ipynb
+│   ├── 03_Classification.ipynb
+│   ├── 04_Regression.ipynb
+│   └── 05_Interpretation.ipynb
 ├── models/
 ├── reports/
+├── src/
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── .gitignore
+
+Data file location:
+- `data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv`
 
 ## Tasks Completed
 
